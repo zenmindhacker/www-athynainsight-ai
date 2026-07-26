@@ -49,3 +49,8 @@ terraform/
 *.tfstate.*
 .terraform/
 .terraform.lock.hcl
+
+# graphify (local only)
+graphify-out/
+.graphifyignore
+.cursor/rules/graphify.mdc
