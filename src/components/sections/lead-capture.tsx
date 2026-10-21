@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Link from "next/link"
 import { Container } from "@/components/ui/container"
 import { Button } from "@/components/ui/button"
 
@@ -67,8 +68,12 @@ export function LeadCapture() {
             </div>
             <h2 className="text-3xl font-bold mb-4">Thank You!</h2>
             <p className="text-lg text-gray-600">
-              You're on the list! We'll be in touch soon with early access to our revolutionary 
-              building code AI platform.
+              You're on the list! We'll be in touch soon. In the meantime, check out our white
+              paper series in the{" "}
+              <Link href="/research" className="text-orange-600 hover:text-orange-700 underline">
+                Research
+              </Link>{" "}
+              section.
             </p>
           </div>
         </Container>
